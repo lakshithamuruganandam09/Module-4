@@ -12,7 +12,14 @@ To write a Python program that handles an **IndexError** when trying to access a
 
 ## 🧾 Program
 Add code here
+list1 = [10, 20, 30, 40]
 
+try:
+  print("Accessing element at index 5:", list1[5])
+except IndexError:
+  print("You're out of list range")
 ## Output
+<img width="263" height="42" alt="image" src="https://github.com/user-attachments/assets/07fc66b0-b2fb-484a-9b86-5baa095fb5aa" />
 
 ## Result
+A Python program was written with an integer list list1 and a try-except block that attempted to access out-of-range index 5 (list1[5]), caught the resulting IndexError, and printed "You're out of list range".
